@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta charset="utf-8">
+    <title>Amizone</title>
+    <meta name="description" content="overview &amp; stats">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <!-- bootstrap & fontawesome -->
+
+
+
+    <link href="Amizonetry2_files/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Amizonetry2_files/font-awesome.min.css">
+    <link rel="stylesheet" href="Amizonetry2_files/color.css">
+    <!-- page specific plugin styles -->
+    <!-- text fonts -->
+    <link href="Amizonetry2_files/css.css" rel="stylesheet" type="text/css">
+    <!-- ace styles -->
+    <link rel="stylesheet" href="Amizonetry2_files/ace.min.css">
+    <link href="Amizonetry2_files/Dashboard.css" rel="stylesheet">
+
+
+    <link href="Amizonetry2_files/bootstrap-datepicker.min.css" rel="stylesheet">
+    <!-- end css for this page-->
+    <script src="Amizonetry2_files/jquery-3.6.0.min.js"></script>
+    
+    <link href="Amizonetry2_files/fancybox.css" rel="stylesheet">
+    <script src="Amizonetry2_files/jquery.unobtrusive-ajax.min.js"></script>
+    <script src="Amizonetry2_files/ace-extra.min.js"></script>
+    <script src="Amizonetry2_files/bootstrap.min.js"></script>
+    <script src="Amizonetry2_files/bootbox.min.js"></script>
+    <!-- page calender plugin scripts -->
+    <!--start  ace scripts -->
+    <script src="Amizonetry2_files/ace-elements.min.js"></script>
+    <script src="Amizonetry2_files/ace.min.js"></script>
+
+    <script src="Amizonetry2_files/jquery.easypiechart.min.js"></script>
+    <script src="Amizonetry2_files/animate-plus.min.js"></script>
+    <script src="Amizonetry2_files/owl.carousel.js"></script>
+    <script src="Amizonetry2_files/bootstrap-datepicker.min.js"></script>
+    
+    <script src="Amizonetry2_files/form-wizard.js"></script>
+    <script src="Amizonetry2_files/validator.js"></script>
+    <link href="Amizonetry2_files/color.css" rel="stylesheet">
+
+    <script src="Amizonetry2_files/jquery.colorbox.min.js"></script>
+
+    <link href="Amizonetry2_files/colorbox.min.css" rel="stylesheet">
+
+    <!-- include the style -->
+    <link rel="stylesheet" href="Amizonetry2_files/alertify.min.css">
+    <!-- include a theme -->
+    <link rel="stylesheet" href="Amizonetry2_files/default.min.css">
+
+    <script src="Amizonetry2_files/alertify.js"></script>
+    <script src="Amizonetry2_files/fancybox.js"></script>
+    <link href="Amizonetry2_files/main.css" rel="stylesheet">
+    <link rel="stylesheet" href="Amizonetry2_files/bootstrap-multiselect.css">
+    <script src="Amizonetry2_files/bootstrap-multiselect.min.js"></script>
+
+    <script src="Amizonetry2_files/jquery.validate.min.js"></script>
+    <script src="Amizonetry2_files/jquery.validate.unobtrusive.min.js"></script>
+
+
+    <style>
+        #myDiv {
+            visibility: hidden;
+            opacity: 0;
+        }
+    </style>
+    <script>
+        alertify.set('notifier', 'position', 'top-right');
+    </script>
+
+    <script>
+        var baseurl = "";
+    </script>
+    <style>
+        #lodingDiv {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1000;
+            display: none;
+            background: rgba(35, 44, 115, 0.5);
+            color: rgba(35, 44, 115, 0.5);
+        }
+
+        #loader {
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            text-align: center;
+            animation: rotate 1s infinite;
+            height: 50px;
+            width: 50px;
+            margin: auto;
+        }
+
+            #loader:before,
+            #loader:after {
+                border-radius: 50%;
+                content: '';
+                display: block;
+                height: 20px;
+                width: 20px;
+            }
+
+            #loader:before {
+                animation: ball1 1s infinite;
+                background-color: #cb2025;
+                box-shadow: 30px 0 0 #f8b334;
+                margin-bottom: 10px;
+            }
+
+            #loader:after {
+                animation: ball2 1s infinite;
+                background-color: #00a096;
+                box-shadow: 30px 0 0 #97bf0d;
+            }
+    </style>
+    <script>
+
+
+        var myVar;
+        function myFunction() {
+            $("#lodingDiv").css("display", "block");
+            myVar = setTimeout(showPage, 300);
+        }
+        function showPage() {
+            $("#lodingDiv").css("display", "none");
+            $("#myDiv").css("visibility", "visible");
+            $("#myDiv").css("opacity", "1");
+        }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Only affect when PWA is running standalone
+            if (window.matchMedia('(display-mode: standalone)').matches) {
+                document.querySelectorAll('a[target="_blank"]').forEach(link => {
+                    link.addEventListener('click', function (e) {
+                        const href = link.href;
+                        // If it’s an external LMS link, open in system browser
+                        if (href.includes('amigolms.amityonline.com')) {
+                            e.preventDefault();
+                            window.open(href, '_blank'); // open in normal browser
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+
+
+
+<style type="text/css">.fancybox-margin{margin-right:0px;}</style><script type="text/javascript" charset="UTF-8" src="Amizonetry2_files/loader.js"></script><link id="load-css-0" rel="stylesheet" type="text/css" href="Amizonetry2_files/tooltip.css"><link id="load-css-1" rel="stylesheet" type="text/css" href="Amizonetry2_files/util.css"><script type="text/javascript" charset="UTF-8" src="Amizonetry2_files/jsapi_compiled_format_module.js"></script><script type="text/javascript" charset="UTF-8" src="Amizonetry2_files/jsapi_compiled_default_module.js"></script><script type="text/javascript" charset="UTF-8" src="Amizonetry2_files/jsapi_compiled_ui_module.js"></script><script type="text/javascript" charset="UTF-8" src="Amizonetry2_files/jsapi_compiled_corechart_module.js"></script><style type="text/css">.fancybox-margin{margin-right:0px;}</style><style type="text/css">.fancybox-margin{margin-right:0px;}</style><style type="text/css">.fancybox-margin{margin-right:0px;}</style><style type="text/css">.fancybox-margin{margin-right:0px;}</style></head>
+
+
+
+<body class="no-skin" onload="myFunction()" oncontextmenu="return false;" id="bodyLode">
+
+    <div id="lodingDiv" style="display: none;">
+        <div id="loader"></div>
+    </div>
+    <script>
+    function beginReadNotificationNav(stype, iNoticeId) {
+        var hfvalue = $('#Hf' + stype + '_' + iNoticeId).val();
+        var count = $('#PendHome' + stype + 's').text();
+        var actualCount = parseInt($.trim(count));
+        if (hfvalue == "False" && actualCount > 0) {
+            $('#PendHome' + stype + 's').text(actualCount - 1);
+            $('#PendHome1' + stype + 's').text(actualCount - 1);
+            $('#Pend' + stype + 's').text(actualCount - 1);
+            $('#Hf' + stype + '_' + iNoticeId).val('True');
+        }
+    }
+
+</script>
+
+<script>
+
+    function imageExists(url, callback) {
+        var img = new Image();
+        img.onload = function () { callback(true); };
+        img.onerror = function () { callback(false); };
+        img.src = url;
+    }
+
+
+    function validateImageURL() {
+
+        var imageUrl = 'https://img.amizone.net/AzureImageNew.ashx?Type=7&amp;ID=BEB0D460-2F2C-4A81-A003-D8AC3E6A7061';
+
+         var html = '';
+          
+                html = '<img class="nav-user-photo" src="https://img.amizone.net/AzureImageNew.ashx?Type=7&amp;ID=BEB0D460-2F2C-4A81-A003-D8AC3E6A7061"/>';
+         
+        imageExists(imageUrl, function (exists) {
+            //Show the result
+            // alert('Fileexists=' + exists);
+            var html = '';
+            if (exists) {
+                html = '<img class="nav-user-photo" src="https://img.amizone.net/AzureImageNew.ashx?Type=7&amp;ID=BEB0D460-2F2C-4A81-A003-D8AC3E6A7061"/>';
+            }
+            else {
+                html = '<img class="nav-user-photo" src="../Images/blankphoto.png"  />';
+            }
+            html = '<img class="nav-user-photo" src="https://img.amizone.net/AzureImageNew.ashx?Type=7&amp;ID=BEB0D460-2F2C-4A81-A003-D8AC3E6A7061"/>';
+
+            // alert(html);
+            $('#userphoto').append(html);
+
+        });
+
+    }
+
+    validateImageURL();
+
+
+</script>
+
+
+
+<style>
+    .margin-left-20{margin-left:20px}
+    .top-notice li {
+        line-height: 20px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .Nav-Note-Title {
+        font-size: 13px;
+        color: #0eb2a4;
+    }
+
+    .Nav-Note-Date {
+        font-size: 12px;
+        color: #18960a;
+    }
+
+    .Nav-Note-View a {
+        font-size: 11px;
+        color: #fff;
+        text-decoration: none;
+        padding: 2px 10px;
+        border-radius: 10px;
+    }
+    @media(min-width:767px) {
+
+        .modal-close-btn-home {
+        display:none;
+        }
+    }
+
+</style>
+
+
+
+<div id="navbar" class="navbar navbar-default ace-save-state navbar-fixed-top" style="">
+    <script type="text/javascript">
+        try { ace.settings.check('navbar', 'fixed') } catch (e) { }
+    </script>
+
+    <div class="navbar-container" id="navbar-container">
+        <button type="button" class="navbar-toggle menu-toggler pull-left" id="menu-toggler" data-target="#sidebar">
+            <span class="sr-only">Toggle sidebar</span>
+
+            <span class="icon-bar"></span>
+
+            <span class="icon-bar"></span>
+
+            <span class="icon-bar"></span>
+        </button>
+
+        <div class="navbar-header pull-left">
+
+
+            <a href="https://s.amizone.net/Home/" class="navbar-brand">
+
+                <img src="Amizonetry2_files/amizone-logo-inner.png">
+
+            </a>
+        </div>
+        <div class="pull-left">
+           
+                
+
+            <h4 class="align-middle white margin-left-20"> Amity University Mumbai</h4>
+                
+            
+           
+        </div>
+            <div class="navbar-buttons pull-right" role="navigation">
+                <ul class="nav ace-nav ">
+
+                    <li class="grey dropdown-modal ">
+
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#" aria-expanded="false">
+                            <i class="ace-icon fa fa-bell"></i>
+                                <span class="badge  badge-grey" id="PendHomeNotifications">
+                                    15
+                                </span>
+                        </a>
+                            <ul class="dropdown-menu-right dropdown-navbar dropdown-menu dropdown-caret dropdown-close">
+                                <li class="dropdown-header">
+                                    <i class="ace-icon fa fa-check"></i>
+                                    <span id="PendHome1Notifications">
+                                        15
+                                    </span> Notices To Read
+                                    <button type="button" class="close modal-close-btn-home" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">×</span>
+                                    </button>
+                                </li>
+
+                                <li class="dropdown-content ace-scroll" style="position: relative;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;">
+                                    <div class="scroll-content" style="">
+                                        <ul class="dropdown-menu dropdown-navbar top-notice">
+
+
+                                                <li>
+                                                    <input type="hidden" id="HfNotification_10910" value="False">
+                                                    <span class="Nav-Note-Title">Circular_153-Working on Saturday, 6th December 2025</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            24 Nov 2025
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('Notification','10910');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/CA9D54CC-09BF-43D7-B29A-7ACF143DDC00?Type=2" id="CA9D54CC-09BF-43D7-B29A-7ACF143DDC00" rel="0">View</a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <input type="hidden" id="HfNotification_10906" value="False">
+                                                    <span class="Nav-Note-Title">Scholarship Fee Notice-Sem-II/ IV/ VI/ VIII/ X</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            20 Nov 2025
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('Notification','10906');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/4884F8B0-970E-4DDA-8C79-3977D747BC8D?Type=2" id="4884F8B0-970E-4DDA-8C79-3977D747BC8D" rel="0">View</a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <input type="hidden" id="HfNotification_10904" value="False">
+                                                    <span class="Nav-Note-Title">Notice-Fee Payment Notice for PG &amp; UG Students Sem II</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            18 Nov 2025
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('Notification','10904');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/5EB97BC2-934F-4CF0-BD9E-15F448E0DE62?Type=2" id="5EB97BC2-934F-4CF0-BD9E-15F448E0DE62" rel="0">View</a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <input type="hidden" id="HfNotification_10903" value="False">
+                                                    <span class="Nav-Note-Title">Notice-Fee Payment Notice for PG &amp; UG Students Sem IV, VI, VIII, X</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            18 Nov 2025
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('Notification','10903');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/1E871D4A-8D32-49D3-A6F9-E0652F672747?Type=2" id="1E871D4A-8D32-49D3-A6F9-E0652F672747" rel="0">View</a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </div></div></div></div></div></li>
+
+                                <li class="dropdown-footer">
+                                    <a data-ajax="true" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Home/ShowNotifications?sNotificationType=Notification">See All Notices with details <i class="ace-icon fa fa-arrow-right"></i></a>
+                                </li>
+                            </ul>
+                    </li>
+                    <li class="purple dropdown-modal">
+
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#" aria-expanded="false">
+                            <i class="ace-icon fa fa-book"></i>
+                                <span class="badge  badge-important" id="PendHomeNotificationExams">
+                                    2
+                                </span>
+                        </a>
+                            <ul class="dropdown-menu-right dropdown-navbar dropdown-menu dropdown-caret dropdown-close">
+                                <li class="dropdown-header">
+                                    <i class="ace-icon fa fa-check"></i>
+                                    <span id="PendHome1NotificationExams">
+                                        2
+                                    </span> Exam Notices To Read <button type="button" class="close modal-close-btn-home" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">×</span>
+                                    </button>
+                                </li>
+
+                                <li class="dropdown-content ace-scroll" style="position: relative;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;">
+                                    <div class="scroll-content" style="">
+                                        <ul class="dropdown-menu dropdown-navbar top-notice">
+                                                <li>
+                                                    <input type="hidden" id="HfNotificationExam_2964" value="False">
+                                                    <span class="Nav-Note-Title">Notice for GSSC Registration Even Sem back papers MAY 2026</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            06 Mar 2026
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('NotificationExam','2964');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/1BB98900-614B-44ED-B0BF-345E017283D8?Type=1" id="1BB98900-614B-44ED-B0BF-345E017283D8" rel="0"> View </a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <input type="hidden" id="HfNotificationExam_2965" value="False">
+                                                    <span class="Nav-Note-Title">Notice for Academic break &amp; passout back papers Registration Even Sem MAY 2026</span>
+                                                    <div class="clearfix">
+                                                        <span class="pull-left Nav-Note-Date">
+                                                            06 Mar 2026
+                                                        </span>
+                                                        <span class="pull-right Nav-Note-View">
+                                                            <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('NotificationExam','2965');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/NoticeDescription/633DC640-C35D-45F7-B5C3-3ABDDD043E99?Type=1" id="633DC640-C35D-45F7-B5C3-3ABDDD043E99" rel="0"> View </a>
+
+                                                        </span>
+                                                    </div>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </div></div></div></div></div></li>
+
+                                <li class="dropdown-footer">
+                                    <a data-ajax="true" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Home/ShowNotifications?sNotificationType=NotificationExam">See All Exam Notices with details <i class="ace-icon fa fa-arrow-right"></i></a>
+                                </li>
+                            </ul>
+                    </li>
+                    <li class="green dropdown-modal">
+
+
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#" aria-expanded="false">
+                            <i class="ace-icon fa fa-sun-o"></i>
+                                <span class="badge  badge-success" id="PendHomeNotificationAmityEvents">
+                                    2
+                                </span>
+                        </a>
+                    <ul class="dropdown-menu-right dropdown-navbar dropdown-menu dropdown-caret dropdown-close" style="">
+                        <li class="dropdown-header">
+                            <i class="ace-icon fa fa-check"></i>
+                            <span id="PendHome1NotificationAmityEvents">
+                                2
+                            </span> Amity Events To Read <button type="button" class="close modal-close-btn-home" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </li>
+
+                        <li class="dropdown-content ace-scroll" style="position: relative;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style="">
+                            <div class="scroll-content" style="">
+                                <ul class="dropdown-menu dropdown-navbar top-notice">
+                                        <li>
+                                            <input type="hidden" id="HfNotificationAmityEvent_16422" value="False">
+                                            <span class="Nav-Note-Title">Leadership Styles Across Cultures: Comparing Western, Asian, and Middle Eastern Approaches</span>
+                                            <div class="clearfix">
+                                                <span class="pull-left Nav-Note-Date">
+                                                    09 Mar 2026
+                                                </span>
+                                                <span class="pull-right Nav-Note-View">
+                                                    <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('NotificationAmityEvent','16422');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/AmityEventDescription/16422?Type=2" id="16422" rel="0"> View </a>
+
+                                                </span>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <input type="hidden" id="HfNotificationAmityEvent_16426" value="False">
+                                            <span class="Nav-Note-Title">MoU with the Physical Research Laboratory (PRL) of the Department of Space</span>
+                                            <div class="clearfix">
+                                                <span class="pull-left Nav-Note-Date">
+                                                    09 Mar 2026
+                                                </span>
+                                                <span class="pull-right Nav-Note-View">
+                                                    <a class="bg-b-blue" data-ajax="true" data-ajax-begin="beginReadNotificationNav('NotificationAmityEvent','16426');" data-ajax-loading="#lodingDiv" data-ajax-method="GET" data-ajax-mode="replace" data-ajax-success=" $('#FormModal').modal('show');" data-ajax-update="#DivForm" href="https://s.amizone.net/Home/AmityEventDescription/16426?Type=2" id="16426" rel="0"> View </a>
+
+                                                </span>
+                                            </div>
+                                        </li>
+                                </ul>
+                            </div>
+                        </div></div></div></div></div></li>
+                      
+                        <li class="dropdown-footer">
+                            <a data-ajax="true" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Home/ShowNotifications?sNotificationType=NotificationAmityEvent">See All Amity Events with details <i class="ace-icon fa fa-arrow-right"></i></a>
+                        </li>
+                    </ul>
+                    </li>
+                    <li class="red dropdown-modal">
+
+
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#" aria-expanded="false">
+                            <i class="ace-icon fa fa-calendar"></i>
+                        </a>
+                    </li>
+
+
+
+
+
+                    <li class="dark-blue open">
+                        <a data-toggle="dropdown" href="https://s.amizone.net/" class="dropdown-toggle" aria-expanded="true">
+                            <span id="userphoto" style=""><img class="nav-user-photo" src="Amizonetry2_files/studentimages_11873200_P.png"></span>
+                            <span class="user-info" style="">
+                                Ms TANVI  MAYUR GAIKAR  <small>A70206923062</small>
+
+
+                            </span>
+
+                            <i class="ace-icon fa fa-caret-down"></i>
+                        </a>
+
+                        <ul class="user-menu dropdown-menu-right dropdown-menu dropdown-yellow dropdown-caret dropdown-close" style="">
+
+                                <li>
+                                    <a data-ajax="true" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/MyProfile/Home" id="0" rel="0">  <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">My Profile</span> </a>                            <b class="arrow"></b>
+                                </li>
+
+
+                            <li>
+
+
+                                <a data-ajax="true" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Home/ChangePassword" id="0" rel="0">  <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">Change Password</span> </a><b class="arrow"></b>
+
+                            </li>
+
+                            <li>
+                                <a href="https://s.amizone.net/Login/logout">
+                                    <i class="ace-icon fa fa-power-off"></i>
+                                    Logout
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div><!-- /.navbar-container -->
+</div>
+
+
+    <div class="main-container" id="main-container">
+        <script type="text/javascript">
+            try { ace.settings.check('main-container', 'fixed') } catch (e) { }
+        </script>
+
+
+        <div id="myDiv" style="visibility: visible; opacity: 1;">
+            
+
+
+<style>
+    .disabledlink {
+        pointer-events: none;
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+</style>
+<div id="sidebar" class="sidebar responsive ace-save-state sidebar-fixed sidebar-scroll" data-sidebar="true" data-sidebar-scroll="true" data-sidebar-hover="true">
+
+
+
+    <!-- /.sidebar-shortcuts -->
+    <div class="nav-wrap-up pos-rel"><div class="nav-wrap" style="max-height: 361.75px;"><div class="nav-wrap-up pos-rel"><div class="nav-wrap"><div class="nav-wrap-up pos-rel"><div class="nav-wrap" style="max-height: 518px;"><div class="nav-wrap-up pos-rel"><div class="nav-wrap" style="max-height: 518px;"><div class="nav-wrap-up pos-rel"><div class="nav-wrap" style="max-height: 873px;"><ul class="nav nav-list" style="position: relative; top: 0px; transition-property: top; transition-duration: 0.15s;">
+
+
+        <li class="active">
+
+<a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Home/_Home" id="0" rel="0">  <i class="menu-icon fa fa-home"></i><span class="menu-text">Home</span> </a><b class="arrow"></b>
+
+
+
+
+        </li>
+
+
+        
+        
+
+                
+        
+
+
+
+
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Calendar/Home" id="M2" rel="0"> <i class="menu-icon fa fa-calendar"></i><span class="menu-text">My Calendar</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Electives/InclusiveSAP" id="M54" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">SAP</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Academics/MyCourses" id="M18" rel="0"> <i class="menu-icon fa fa-book"></i><span class="menu-text">My Courses</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Registration/RepotrsRegistrationForABS" id="M1" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">Registration</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/TimeTable/Home" id="M10" rel="0"> <i class="menu-icon fa fa-clock-o"></i><span class="menu-text">Time Table</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/FacultyFeeback/FacultyFeedback" id="M27" rel="0"> <i class="menu-icon fa fa-users"></i><span class="menu-text">My Faculty</span> </a><b class="arrow"></b>
+                    </li>
+                        <li class="open">
+                            <a href="#" class="dropdown-toggle">
+                                <i class="menu-icon fa fa-pencil-square-o"></i>
+                                <span class="menu-text"> Examination </span><b class="arrow fa fa-angle-down"></b>
+                            </a><b class="arrow"></b>
+                            <ul class="submenu nav-show" style="display: block;">
+
+                                        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Examination/Examination" id="M21" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Examination Result</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Examination/ExaminationForm" id="M22" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Examination Form</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Examination/Rechecking" id="M23" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Apply For Rechecking</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Examination/SuppExam" id="M26" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Supp. Exam Form</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Examination/SpecialExam" id="M60" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Back Paper Exam Form</span> </a><b class="arrow"></b>
+
+        </li>
+
+                            </ul>
+                        </li>
+                        <li class="">
+                            <a href="#" class="dropdown-toggle">
+                                <i class="menu-icon fa fa-lastfm"></i>
+                                <span class="menu-text"> ATPC Placement </span><b class="arrow fa fa-angle-down"></b>
+                            </a><b class="arrow"></b>
+                            <ul class="submenu nav-show">
+
+                                        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Placement/PlacementDetails" id="M109" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Placement</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Placement/PlacementDetails/UploadResume" id="M118" rel="0"> <i class=""></i><span class="menu-text">Upload Resume</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Placement/CorporatEvent" id="M114" rel="0"> <i class=""></i><span class="menu-text">Corporate Event Registration</span> </a><b class="arrow"></b>
+
+        </li>
+        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Placement/PlacementDetails/IntrenshipIndex" id="M117" rel="0"> <i class=""></i><span class="menu-text">Internship</span> </a><b class="arrow"></b>
+
+        </li>
+
+                            </ul>
+                        </li>
+                        <li class="">
+                            <a href="#" class="dropdown-toggle">
+                                <i class="menu-icon fa fa-tag"></i>
+                                <span class="menu-text"> Student Document </span><b class="arrow fa fa-angle-down"></b>
+                            </a><b class="arrow"></b>
+                            <ul class="submenu nav-show">
+
+                                        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/StudentDocument/StudentDocument" id="M4" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Document Downloads</span> </a><b class="arrow"></b>
+
+        </li>
+
+                            </ul>
+                        </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/FeeStructure/FeeStructure" id="M30" rel="0"> <i class="menu-icon fa fa-money"></i><span class="menu-text">Fee Details</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/IQA/IQAChat" id="M98" rel="0"> <i class="menu-icon fa fa-money"></i><span class="menu-text">IAD</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/GSSC/GsscRegistration/GsscRegistration" id="M33" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">Gssc Registration</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/SuggestionBox/SuggestionBox" id="M44" rel="0"> <i class="menu-icon fa fa-comment-o"></i><span class="menu-text">Suggestion Box</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/TheGlobalTimes/Home" id="M82" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">The Global Times</span> </a><b class="arrow"></b>
+                    </li>
+                        <li class="">
+                            <a href="#" class="dropdown-toggle">
+                                <i class="menu-icon fa fa-pencil-square-o"></i>
+                                <span class="menu-text"> NTCC </span><b class="arrow fa fa-angle-down"></b>
+                            </a><b class="arrow"></b>
+                            <ul class="submenu nav-show">
+
+                                        <li class="">
+            <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/NTCC/NTCC/IntershipRFNABS" id="M42" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">NTCC - Internship</span> </a><b class="arrow"></b>
+
+        </li>
+
+                            </ul>
+                        </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Scholarship/ScholarShipCoems" id="M129" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">Scholarship</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Extra/WriteOf" id="M39" rel="0"> <i class="menu-icon fa fa-comment-o"></i><span class="menu-text">Write to Chairman</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/RegisterForWifi/mac" id="M41" rel="0"> <i class="menu-icon fa fa-wifi"></i><span class="menu-text">Register for Wifi</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/AmityResearchRepository/Home" id="M93" rel="0"> <i class="menu-icon fa fa-tag"></i><span class="menu-text">Research Repository</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/AmityHostel/HostelPage" id="M6" rel="0"> <i class="menu-icon fa fa-h-square"></i><span class="menu-text">Hostel</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/ASAP/GenrateCode" id="M74" rel="0"> <i class="menu-icon fa fa-tag"></i><span class="menu-text">ASAP</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Transcripts/Transcripts" id="M12" rel="0"> <i class="menu-icon fa fa-caret-right"></i><span class="menu-text">Apply For Transcript</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Transport/Transport" id="M66" rel="0"> <i class="menu-icon fa fa-bus"></i><span class="menu-text">Apply For  Charter Bus Service</span> </a><b class="arrow"></b>
+                    </li>
+                    <li>
+                        <a data-ajax="true" data-ajax-begin="$('#sidebar').removeClass('display');" data-ajax-loading="#lodingDiv" data-ajax-mode="replace" data-ajax-success=" $('body,html').animate({scrollTop : 0}, 500);" data-ajax-update="#Div_Partial" href="https://s.amizone.net/Withdrawal/Status/WithdrawalInterFace" id="M43" rel="0"> <i class="menu-icon fa fa-pencil-square-o"></i><span class="menu-text">Withdrawal</span> </a><b class="arrow"></b>
+                    </li>
+
+
+
+        <li class="">
+            <a href="https://s.amizone.net/Login/logout">
+                <i class="menu-icon fa  fa-power-off"></i><span class="menu-text">Logout</span>
+            </a><b class="arrow"></b>
+        </li>
+
+
+
+    </ul></div><div class="ace-scroll nav-scroll"><div class="scroll-track scroll-active" style="height: 873px;"><div class="scroll-bar" style="height: 624px; top: 0px; transition-property: top; transition-duration: 0.1s;"></div></div><div class="scroll-content" style="max-height: 873px;"><div style="height: 1222px; width: 8px;"></div></div></div></div></div><div class="ace-scroll nav-scroll"><div class="scroll-track scroll-active" style="height: 200px;"><div class="scroll-bar" style="height: 77px; top: 0px;"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track scroll-active" style="height: 518px;"><div class="scroll-bar" style="height: 220px; top: 0px; transition-property: top; transition-duration: 0.1s;"></div></div><div class="scroll-content" style="max-height: 518px;"><div style="height: 1222px; width: 8px;"></div></div></div></div></div></div><div class="ace-scroll nav-scroll"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style=""><div class="scroll-track scroll-active" style="height: 200px;"><div class="scroll-bar" style="height: 77px; top: 0px;"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track scroll-active" style="height: 518px;"><div class="scroll-bar" style="height: 220px; top: 0px; transition-property: top; transition-duration: 0.1s;"></div></div><div class="scroll-content" style="max-height: 518px;"><div style="height: 1222px; width: 8px;"></div></div></div></div></div></div></div><div class="ace-scroll nav-scroll scroll-disabled"><div class="scroll-track" style="display: none;"><div class="scroll-bar" style="top: 0px; transition-property: top; transition-duration: 0.1s;"></div></div><div class="scroll-content" style=""><div></div></div></div></div></div><div class="ace-scroll nav-scroll"><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style=""><div class="scroll-track" style="display: none;"><div class="scroll-bar"></div></div><div class="scroll-content" style=""><div class="scroll-track scroll-active" style="height: 200px;"><div class="scroll-bar" style="height: 110px; top: 0px;"></div></div><div class="scroll-content" style="max-height: 200px;"><div class="scroll-track scroll-active" style="height: 361.75px;"><div class="scroll-bar" style="height: 107px; top: 0px; transition-property: top; transition-duration: 0.1s;"></div></div><div class="scroll-content" style="max-height: 361.75px;"><div style="height: 1222px; width: 8px;"></div></div></div></div></div></div></div>
+            <!-- /.nav-list -->
+            <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse" style="z-index: 1;">
+                <i class="ace-icon fa fa-angle-double-left" data-icon1="ace-icon fa fa-angle-double-left" data-icon2="ace-icon fa fa-angle-double-right"></i>
+            </div>
+
+</div>
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+<div id="Div_Partial" class="main-content">
+
+
+
+
+<div class="main-content">
+    <div class="main-content-inner">
+        <div class="breadcrumbs" id="breadcrumbs">
+            <script type="text/javascript">
+                try { ace.settings.check('breadcrumbs', 'fixed') } catch (e) { }
+            </script>
+            <ul class="breadcrumb">
+                <li><i class="ace-icon fa fa-home home-icon"></i><a href="https://s.amizone.net/home">Home</a> </li>
+                <li class="active">Examination</li>
+            </ul>
+            <!-- /.breadcrumb -->
+            <!-- /.nav-search -->
+        </div>
+
+
+        <div class="page-content">
+
+
+
+
+            <div class="page-header">
+                <h1>
+                    Examination
+                </h1>
+
+            </div>
+            <ol class="notice-list notice-list-in-box">
+                <li> Name     <b>Ms TANVI  MAYUR GAIKAR </b></li>
+                <li> Enrollment No.     <b>A70206923062</b></li>
+            </ol>
+
+            <!-- /.ace-settings-container -->
+                <div class="row">
+                    <div class="col-xs-12">
+                        <div class="panel-group" id="accordion">
+                            <div class="panel panel-default">
+                                <div class="panel-heading">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="text-right">
+                                                <form class="form-inline" novalidate="novalidate">
+
+
+
+                                                    <div class="form-group">
+
+                                                        <span class="pull-right" style="font-size:14px;">
+                                                            Semester/Year(s) Exam Result :
+
+                                                            <select class="form-control required" data-val="true" data-val-number="The field CurrentSemesterInfo must be a number." data-val-required="The CurrentSemesterInfo field is required." id="CurrentSemesterInfo" name="CurrentSemesterInfo" onchange="getCourseDetails()" style="height:25px; width:100px; padding:1px 6px;"><option value="">Semester/Year</option>
+<option selected="selected" value="5">5</option>
+<option value="4">4</option>
+<option value="3">3</option>
+<option value="2">2</option>
+<option value="1">1</option>
+</select>
+                                                        </span>
+
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div id="collapse1" class="panel-collapse collapse in">
+                                    <div class="panel-body">
+                                        <div class="col register-div">
+                                            <div id="CourseListSemWise">
+                                                
+
+        <div id="no-more-tables">
+
+            
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                                
+                                &nbsp;
+                        <table class="table table-bordered table-striped table-condensed">
+                <thead class="cf">
+                    <tr class="bad">
+                            <th>Sno</th>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>CE</th>
+                            <th>MaxCE</th>
+                            <th>EE</th>
+                            <th>MaxEE</th>
+                            <th>Total</th>
+                            <th>Max Total</th>
+                            <th>ACU</th>
+                            <th>Go</th>
+                            <th>GP</th>
+                            <th>CP</th>
+                            <th>ECU</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        <tr class="bad">
+                                <td data-title="Sno">1</td><td data-title="Course Code">CSE2512N</td><td data-title="Course Title">EMPLOYABILITY SKILL</td><td data-title="CE">31</td><td data-title="MaxCE">50</td><td data-title="EE">37</td><td data-title="MaxEE">50</td><td data-title="Total">68</td><td data-title="Max Total">100</td><td data-title="ACU">1</td><td data-title="Go">B+</td><td data-title="GP">7</td><td data-title="CP">7</td><td data-title="ECU">1</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">2</td><td data-title="Course Code">FLS2511N</td><td data-title="Course Title">SPANISH-V</td><td data-title="CE">33</td><td data-title="MaxCE">50</td><td data-title="EE">41</td><td data-title="MaxEE">50</td><td data-title="Total">74</td><td data-title="Max Total">100</td><td data-title="ACU">2</td><td data-title="Go">A-</td><td data-title="GP">8</td><td data-title="CP">16</td><td data-title="ECU">2</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">3</td><td data-title="Course Code">PSY2501N</td><td data-title="Course Title">CLINICAL PSYCHOLOGY</td><td data-title="CE">15</td><td data-title="MaxCE">30</td><td data-title="EE">50</td><td data-title="MaxEE">70</td><td data-title="Total">65</td><td data-title="Max Total">100</td><td data-title="ACU">3</td><td data-title="Go">B+</td><td data-title="GP">7</td><td data-title="CP">21</td><td data-title="ECU">3</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">4</td><td data-title="Course Code">PSY2502N</td><td data-title="Course Title">PSYCHOMETRICS</td><td data-title="CE">10</td><td data-title="MaxCE">30</td><td data-title="EE">52</td><td data-title="MaxEE">70</td><td data-title="Total">62</td><td data-title="Max Total">100</td><td data-title="ACU">3</td><td data-title="Go">B+</td><td data-title="GP">7</td><td data-title="CP">21</td><td data-title="ECU">3</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">5</td><td data-title="Course Code">PSY2503N</td><td data-title="Course Title">PSYCHOLOGICAL PRACTICAL-V</td><td data-title="CE">50</td><td data-title="MaxCE">100</td><td data-title="EE">0</td><td data-title="MaxEE">0</td><td data-title="Total">50</td><td data-title="Max Total">100</td><td data-title="ACU">3</td><td data-title="Go">B-</td><td data-title="GP">5</td><td data-title="CP">18</td><td data-title="ECU">3</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">6</td><td data-title="Course Code">PSY2504N</td><td data-title="Course Title">REHABILITATION PSYCHOLOGY</td><td data-title="CE">5</td><td data-title="MaxCE">30</td><td data-title="EE">55</td><td data-title="MaxEE">70</td><td data-title="Total">60</td><td data-title="Max Total">100</td><td data-title="ACU">3</td><td data-title="Go">B</td><td data-title="GP">6</td><td data-title="CP">18</td><td data-title="ECU">3</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">7</td><td data-title="Course Code">PSY2509N</td><td data-title="Course Title">GERIATRIC PSYCHOLOGY</td><td data-title="CE">12</td><td data-title="MaxCE">30</td><td data-title="EE">48</td><td data-title="MaxEE">70</td><td data-title="Total">60</td><td data-title="Max Total">100</td><td data-title="ACU">4</td><td data-title="Go">B+</td><td data-title="GP">7</td><td data-title="CP">28</td><td data-title="ECU">4</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">8</td><td data-title="Course Code">PSY2513N</td><td data-title="Course Title">PSYCHOLOGICAL WORKSHOP- IV</td><td data-title="CE">86</td><td data-title="MaxCE">100</td><td data-title="EE">0</td><td data-title="MaxEE">0</td><td data-title="Total">86</td><td data-title="Max Total">100</td><td data-title="ACU">1</td><td data-title="Go">A+</td><td data-title="GP">10</td><td data-title="CP">10</td><td data-title="ECU">1</td></tr>
+                        <tr class="bad">
+                                <td data-title="Sno">9</td><td data-title="Course Code">PSY2521N</td><td data-title="Course Title">SUMMER INTERNSHIP (NTCC)</td><td data-title="CE">80</td><td data-title="MaxCE">100</td><td data-title="EE">0</td><td data-title="MaxEE">0</td><td data-title="Total">80</td><td data-title="Max Total">100</td><td data-title="ACU">5</td><td data-title="Go">B+</td><td data-title="GP">7</td><td data-title="CP">35</td><td data-title="ECU">5</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div id="no-more-tables">
+            <table class="table table-bordered table-striped table-condensed">
+                <thead class="cf">
+                    <tr class="bad">
+                                <th>Semester</th>
+                                <th>SGPA</th>
+                                <th>CGPA</th>
+                                <th>Back Papers</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        <tr class="bad">
+                                    <td data-title="Semester">
+                                        1&nbsp;
+                                    </td>
+                                    <td data-title="SGPA">
+                                        7.13&nbsp;
+                                    </td>
+                                    <td data-title="CGPA">
+                                        &nbsp;
+                                    </td>
+                                    <td data-title="Back Papers">
+                                        0&nbsp;
+                                    </td>
+                        </tr>
+                        <tr class="bad">
+                                    <td data-title="Semester">
+                                        2&nbsp;
+                                    </td>
+                                    <td data-title="SGPA">
+                                        5.09&nbsp;
+                                    </td>
+                                    <td data-title="CGPA">
+                                        6.13&nbsp;
+                                    </td>
+                                    <td data-title="Back Papers">
+                                        2&nbsp;
+                                    </td>
+                        </tr>
+                        <tr class="bad">
+                                    <td data-title="Semester">
+                                        3&nbsp;
+                                    </td>
+                                    <td data-title="SGPA">
+                                        6.43&nbsp;
+                                    </td>
+                                    <td data-title="CGPA">
+                                        6.92&nbsp;
+                                    </td>
+                                    <td data-title="Back Papers">
+                                        0&nbsp;
+                                    </td>
+                        </tr>
+                        <tr class="bad">
+                                    <td data-title="Semester">
+                                        4&nbsp;
+                                    </td>
+                                    <td data-title="SGPA">
+                                        2.24&nbsp;
+                                    </td>
+                                    <td data-title="CGPA">
+                                        4.88&nbsp;
+                                    </td>
+                                    <td data-title="Back Papers">
+                                        6&nbsp;
+                                    </td>
+                        </tr>
+                        <tr class="bad">
+                                    <td data-title="Semester">
+                                        5&nbsp;
+                                    </td>
+                                    <td data-title="SGPA">
+                                        7.32&nbsp;
+                                    </td>
+                                    <td data-title="CGPA">
+                                        4.64&nbsp;
+                                    </td>
+                                    <td data-title="Back Papers">
+                                        0&nbsp;
+                                    </td>
+                        </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="responsive">
+                    <table class="table table-bordered table-striped table-condensed table_new">
+
+                        <tbody>
+                            <tr class="bad">
+                                <td colspan="2" style="border-top:solid 1px #ddd;">
+                                    * Mandatory Course. Passing is Mandatory. Credit is not counted for calculation
+                                    of SGPA.<br>
+                                    - For indicative purpose only.<br>
+                                    No one is responsible for any 
+inadvertent error that may have crept in the results being published on 
+NET. The results published on net are for immediate information to the 
+examinees. These cannot be treated as original mark sheets. Original 
+mark sheets are issued by the University.
+
+                                        <span>
+                                            <br> <br>
+                                            *The minimum passing SGPA 
+for each semester is 4.5 for Under Graduate Programmes and 5.0 for Post 
+Graduate, Integrated and Dual Degree Programmes. For BArch, the minimum 
+passing SGPA for each semester is 5.0
+                                            <br> <br>
+                                            *The Student should secure a
+ minimum overall Cumulative Grade Point Average (CGPA) of 6 in the case 
+of Post Graduate, Integrated and Dual Degree Programmes and 5.0 in the 
+case of Under Graduate programmes at the end of final year to become 
+eligible for award of Degree.
+                                        </span>
+
+                                </td>
+                            </tr>
+                            <tr class="bad">
+                                <td colspan="2"><b>Abbreviation :</b></td>
+                            </tr>
+
+                            <tr class="bad">
+                                <td>AB</td>
+                                <td>Absent</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>DE/DC</td>
+                                <td>Debarred</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>UFM</td>
+                                <td nowrap="nowrap">Unfair Means</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>RL</td>
+                                <td nowrap="nowrap">Result Later</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>I</td>
+                                <td>Incomplete</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>EC</td>
+                                <td>Exam Cancelled</td>
+                            </tr>
+                            <tr class="bad">
+                                <td>IE</td>
+                                <td>Incomplete Examination</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="responsive">
+                    <table class="table table-bordered table-striped table-condensed ">
+                        <tbody>
+                            <tr class="bad">
+                                <td style="border-top:solid 1px #ddd;">Column</td>
+                                <td style="border-top:solid 1px #ddd;">Description</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> Sem</td>
+                                <td> Semester</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> CE</td>
+                                <td> Continuous Evaluation Marks Obtained</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> MaxCE</td>
+                                <td> Continuous Evaluation Maximum Marks</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> EE</td>
+                                <td> Endterm Examinatioin Marks Obtained</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> MaxEE</td>
+                                <td> Endterm Examination Maximum Marks</td>
+                            </tr>
+
+                            <tr class="bad">
+                                <td> Total</td>
+                                <td> Total Marks Obtained</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> MaxTotal</td>
+                                <td> Total Maximum Marks</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> ACU</td>
+                                <td> Associated Credit Units</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> GO</td>
+                                <td> Grade Obtained</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> GP</td>
+                                <td> Grade Points</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> CP</td>
+                                <td> Credit Points</td>
+                            </tr>
+                            <tr class="bad">
+                                <td> ECU</td>
+                                <td> Earned Credit Units</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+<script src="Amizonetry2_files/Examination.js"></script>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- /.col -->
+        </div>
+        <!-- /.row -->
+    </div>
+
+    <!-- /.page-content -->
+</div>
+<!-- /.main-content -->
+<a href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-inverse">
+    <i class="ace-icon fa fa-angle-double-up icon-only bigger-110">
+    </i>
+</a>
+<script>
+    function getCourseDetails() {
+        $.post("/Examination/Examination/ExaminationListSemWise",
+            { sem: $("#CurrentSemesterInfo").val() },
+            function (data) {
+                $("#CourseListSemWise").html(data);
+    });
+}
+</script></div>
+
+
+
+
+            <div class="footer">
+    <div class="footer-inner">
+        <div class="footer-content">
+            <span class="bigger-120">
+                
+                 <span class="blue bolder"> © Amizone</span>
+              
+                    For any technical issue, please write to <a href="mailto:amizone@amity.edu;">amizone@amity.edu</a>
+                 
+                </span>
+            
+            &nbsp; &nbsp;
+            
+        </div>
+    </div>
+</div>
+
+        </div>
+        <a href="https://s.amizone.net/" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-inverse"> <i class="ace-icon fa fa-angle-double-up icon-only bigger-110"></i> </a>
+    </div>
+    <!-- /.main-container -->
+    <!--end  ace scripts -->
+    <div class="modal fade" id="FormModalSm" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+        <div class="modal-dialog modal-sm" role="document">
+            <div class="modal-content" id="DivFormSm">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal  fade" id="FormModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+        <div class="modal-dialog " role="document">
+            <div class="modal-content" id="DivForm">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal  fade" id="FormModalLg" tabindex="-1" role="dialog" aria-labelledby="myModalLabelLg">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content" id="DivFormLg">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-default" style="display: none;">
+        <div class="modal-dialog" style="width:85%;height:75%">
+            <div class="modal-content" id="ModelContent">
+            </div>
+        </div>
+    </div>
+   
+
+
+<div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div><div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div><div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div><div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div><div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div></body></html>
